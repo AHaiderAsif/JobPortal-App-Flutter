@@ -3,7 +3,9 @@
 ## Demo Video
 Click below to watch the application demo:
 
-▶️ [Watch Demo Video](video/spotjob.mp4)
+▶️ [Watch Demo Video]
+
+
 
 
 ## Screenshots
